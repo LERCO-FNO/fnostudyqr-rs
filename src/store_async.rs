@@ -54,6 +54,8 @@ pub(crate) static ABSTRACT_SYNTAXES: &[&str] = &[
     COMPREHENSIVE_SR_STORAGE,
     VERIFICATION,
     X_RAY_RADIATION_DOSE_SR_STORAGE,
+    RT_STRUCTURE_SET_STORAGE,
+    RT_RADIATION_SET_STORAGE,
 ];
 
 fn create_cstore_response(
